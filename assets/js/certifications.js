@@ -1,4 +1,4 @@
-/* Galería pública: 29 credenciales; originales privados excluidos. */
+/* Galería pública: 35 credenciales; originales privados excluidos. */
 window.PORTFOLIO_CREDENTIALS = Object.freeze([
   {
     "title": "Desarrollo Web Full Stack - Nivel Avanzado",
@@ -222,6 +222,84 @@ window.PORTFOLIO_CREDENTIALS = Object.freeze([
     "height": 1391,
     "publicReviewed": true,
     "verification": "https://coursera.org/verify/YIKL3YINBOCC"
+  },
+  {
+    "title": "Diplomado en Ciberseguridad, Ciberdefensa y Protección de Datos",
+    "category": "security",
+    "issuer": "CNCS · PUCMM · UNICARIBE · ITLA · INTEC · UCE",
+    "date": "01/12/2026",
+    "kind": "Diplomado",
+    "image": "assets/certifications/ciberseguridad-diplomado-cncs.webp",
+    "thumbnail": "assets/certifications/ciberseguridad-diplomado-cncs-thumb.webp",
+    "width": 1800,
+    "height": 1380,
+    "publicReviewed": true,
+    "privacy": "Código QR omitido de esta copia pública."
+  },
+  {
+    "title": "Fundamentos de la Ciberseguridad y el Ecosistema Digital",
+    "category": "security",
+    "issuer": "CNCS · PUCMM",
+    "date": "29/11/2026",
+    "kind": "Curso completado",
+    "image": "assets/certifications/ciberseguridad-fundamentos-pucmm.webp",
+    "thumbnail": "assets/certifications/ciberseguridad-fundamentos-pucmm-thumb.webp",
+    "width": 1800,
+    "height": 1380,
+    "publicReviewed": true,
+    "privacy": "Código QR omitido de esta copia pública."
+  },
+  {
+    "title": "Gestión de Riesgos, Gobierno y Políticas de Seguridad",
+    "category": "security",
+    "issuer": "CNCS · UNICARIBE",
+    "date": "29/11/2026",
+    "kind": "Curso completado",
+    "image": "assets/certifications/gestion-riesgos-unicaribe.webp",
+    "thumbnail": "assets/certifications/gestion-riesgos-unicaribe-thumb.webp",
+    "width": 1800,
+    "height": 1380,
+    "publicReviewed": true,
+    "privacy": "Código QR omitido de esta copia pública."
+  },
+  {
+    "title": "Seguridad de Redes, Infraestructura y Arquitecturas Zero Trust",
+    "category": "security",
+    "issuer": "CNCS · ITLA",
+    "date": "30/11/2026",
+    "kind": "Curso completado",
+    "image": "assets/certifications/seguridad-redes-itla.webp",
+    "thumbnail": "assets/certifications/seguridad-redes-itla-thumb.webp",
+    "width": 1800,
+    "height": 1380,
+    "publicReviewed": true,
+    "privacy": "Código QR omitido de esta copia pública."
+  },
+  {
+    "title": "Fundamentos de Criptografía y Protección de Datos",
+    "category": "security",
+    "issuer": "CNCS · INTEC",
+    "date": "01/12/2026",
+    "kind": "Curso completado",
+    "image": "assets/certifications/criptografia-intec.webp",
+    "thumbnail": "assets/certifications/criptografia-intec-thumb.webp",
+    "width": 1800,
+    "height": 1380,
+    "publicReviewed": true,
+    "privacy": "Código QR omitido de esta copia pública."
+  },
+  {
+    "title": "Análisis de Vulnerabilidades, Seguridad Ofensiva y Ciberdefensa",
+    "category": "security",
+    "issuer": "CNCS · UCE",
+    "date": "01/12/2026",
+    "kind": "Curso completado",
+    "image": "assets/certifications/vulnerabilidades-uce.webp",
+    "thumbnail": "assets/certifications/vulnerabilidades-uce-thumb.webp",
+    "width": 1800,
+    "height": 1380,
+    "publicReviewed": true,
+    "privacy": "Código QR omitido de esta copia pública."
   },
   {
     "title": "Ciberseguridad - Nivel Intermedio",

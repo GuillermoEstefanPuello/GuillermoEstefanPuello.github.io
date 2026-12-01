@@ -130,11 +130,11 @@ test('miniaturas seguras, tipos y avisos conservan su significado', () => {
   }
 });
 
-test('el inventario real conserva 24 tecnológicas, cinco complementarias y las prioridades', () => {
+test('el inventario real conserva 30 tecnológicas, cinco complementarias y las prioridades', () => {
   const context = { window: {} };
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../assets/js/certifications.js'), 'utf8'), context);
   const records = context.window.PORTFOLIO_CREDENTIALS;
-  assert.equal(records.length, 29);
+  assert.equal(records.length, 35);
   assert.ok(records.every(record => record.publicReviewed && record.kind && record.issuer && record.date));
   assert.deepEqual(Array.from(records.slice(0, 3), record => path.basename(record.image)), ['fullstack-avanzado.webp', 'fullstack-intermedio.webp', 'ibm-software-engineering.webp']);
   for (const record of records) {
@@ -146,9 +146,9 @@ test('el inventario real conserva 24 tecnológicas, cinco complementarias y las 
     ['fullstack', 'ai']
   );
   const page = run({ records });
-  assert.equal(page.gallery.children.reduce((sum, group) => sum + group.children[1].children.length, 0), 24);
+  assert.equal(page.gallery.children.reduce((sum, group) => sum + group.children[1].children.length, 0), 30);
   assert.equal(page.complementary.children.length, 5);
-  for (const [key, expected] of [['fullstack', 4], ['data', 8], ['management', 5], ['security', 3], ['ai', 3], ['marketing', 1]]) {
+  for (const [key, expected] of [['fullstack', 4], ['data', 8], ['management', 5], ['security', 9], ['ai', 3], ['marketing', 1]]) {
     page.buttons.find(button => button.dataset.certFilter === key).listeners.click();
     assert.equal(page.gallery.children[0].children[1].children.length, expected);
     assert.equal(page.empty.hidden, true);
